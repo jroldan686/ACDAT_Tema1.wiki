@@ -18,7 +18,7 @@ Producto *	:	Indica que se va a operar una multiplicación.
 División /	:	Indica que se va a operar una división.
 Igual =	:	Permite calcular las operaciones ya indicadas.
 
-		Botones especiales
+Botones especiales
 
 ·	:	El punto permite indicar que se va a escribir parte 
 decimal. Si se escribe por primera vez la parte entera es un cero seguido del punto y el resto de decimales.
